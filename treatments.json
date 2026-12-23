@@ -1,0 +1,10 @@
+[
+    {
+        "appointment_id": "A02",
+        "pet_id": "cd345",
+        "diagnosis": "leg injury",
+        "category": "bandages",
+        "medicine": "vivo wraps",
+        "charge": 500.0
+    }
+]
