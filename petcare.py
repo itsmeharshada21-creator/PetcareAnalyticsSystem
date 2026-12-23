@@ -12,24 +12,6 @@ vaccinations = []
 
 # -------------------- A. PET REGISTRATION --------------------
 
-def register_pet():
-    pet_id = input("Enter Pet ID: ")
-
-    if pet_id in pets:
-        print("Pet ID already exists!")
-        return
-
-    pets[pet_id] = {
-        "name": input("Pet Name: "),
-        "animal": input("Animal Type: "),
-        "breed": input("Breed: "),
-        "age": input("Age: "),
-        "owner": input("Owner Name: ")
-    }
-
-    print("Pet registered successfully!")
-
-
 def display_pets():
     if not pets:
         print("No pets registered.")
